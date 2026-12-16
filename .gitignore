@@ -1,0 +1,24 @@
+# Berkas hasil kompilasi
+*.class
+
+# Dependensi dan hasil build
+*.jar
+build/
+out/
+target/
+bin/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Berkas log
+*.log
